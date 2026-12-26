@@ -101,3 +101,6 @@ details.q p{margin:8px 0 0;color:var(--muted)}
 figure:not(.wide) img{max-height:480px;object-fit:cover}
 .site-footer>*{max-width:1100px;margin-left:auto;margin-right:auto}
 .site-footer p{margin-bottom:.6em}
+.fees{border-collapse:collapse;width:100%;max-width:480px;margin:8px 0 0}
+.fees th,.fees td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--soft)}
+.fees tbody th{font-weight:400}
