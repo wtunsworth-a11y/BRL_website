@@ -1,0 +1,5 @@
+# Ignore everything except the website itself.
+/*
+!/.gitignore
+!/.github/
+!/public/
